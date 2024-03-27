@@ -19,3 +19,37 @@ What measures can we take to ensure our service is accessible and beneficial to 
 How do we uphold ethical practices and public trust as we grow and navigate competitive urban markets?
 
 
+C. Strategy with Ethical Impacts and Safeguards
+
+Objective 1: Enhancing Urban Mobility with Technology
+Key Result 1: Develop and Launch a Mobile-Based app for on-demand air travel by Q4 of 2024.
+Metric: Track the development progress of the app and the launch date.
+Experiment: Conduct a beta test for the app with a small group of users before launch. Then collect the feedback from the users and make any necessary adjustments.
+Key Result 2: Reach a user-base of 50,000 active users by the end of 2026.
+Metric: Monitor the number of users on a monthly basis using in-app analytics.
+Experiment: Run marketing campaigns and referral programs that could attract new users. Monitor the growth rate and adjust strategies accordingly.
+
+
+Key Result 3: Achieve a 30% reduction in average travel time for users by the end of 2027.
+Metric: conduct regular surveys to collect user feedback on travel time. Then calculate the average travel time reduction percentage.
+Experiment: Implement a feature in the app that allows users to report their air travel times. Analyze the data to measure the reduction in travel time.
+
+Ethical Issues/Impact: The use of a mobile-based app for on-demand air travel could potentially raise security and data privacy concerns. There’s also the potential risk of E-waste if older devices cannot support the app.
+
+Ethical Safeguard: As the app gets developed, ensure that data encryption and privacy measures are in place. Regularly update the app so it can support a wider range of devices and minimize e-waste.
+
+Objective 2: Promote Accessibility and Community benefits
+
+Key Result 1: implementing a pricing model that is affordable for at least 90% of the urban population by the end of 2026.
+Metric: Conduct market research to understand the affordability for the urban population. Monitor the percentage of users who find the pricing model affordable throughout surveys.
+Experiment: Test different pricing models with a subset of users to determine the most affordable option.
+
+Key Result 2: Establish partnerships with local governments and organizations in 10 cities to ensure coverage for underserved populations by Q3 of 2027
+Metric: Track the number of partnerships established and the increase in coverage in underserved areas.
+Experiment: Pilot the service to one city before expanding to others, and use this pilot to inform the  partnership strategies in other cities.
+
+Key Result 3: receiver a user satisfaction score of at least 90% by the end of 2027
+Metric: Conduct  regular consumer satisfaction surveys and calculate the average score.
+Experiment: Implement a feature in the app for users to rate their satisfaction with the service. It will prompt the user to rate it at a 1-10 scale rate with 1 being the worst and 10 being the best. Then calculate the average user satisfaction score.
+
+Ethical Issues/Impact: Implementing a pricing model that is affordable for at least 90% of our users, could inadvertently exclude the remaining 10% from being able to afford 
