@@ -1,23 +1,20 @@
 A. Company Name of Fictitious Company
-
 CityLink Solutions is an innovative tech startup poised to redefine urban mobility. Our goal is to facilitate smooth, on-demand travel options that cater to the rhythm of city life, making every trip efficient, enjoyable, and eco-friendly.
 
 B. Long-Term Vision Statement
-
-Goals: 
+Goals:
 CityLink Solutions is driven by the ambition to transform urban travel dynamics. We aim to reduce the congestion and pollution associated with traditional transportation methods by providing a reliable, user-friendly, and sustainable alternative.
 
 Idea Origination:
 The spark for CityLink Solutions came from a shared observation among the founders: the pressing need for a more adaptive, less polluting urban transport system. This led to the vision of harnessing technology to create smarter, greener, and more accessible transportation solutions for urban environments.
 
-Purpose/Values/Mission: 
+Purpose/Values/Mission:
 Our core purpose is to foster better connectivity within urban areas in harmony with the environment and community needs. We prioritize innovation, sustainability, and accessibility. Our mission is to offer a transportation solution that is not just a means to an end but a step towards healthier, more vibrant cities.
 
 Key Questions:
 How can we employ technology to make urban transportation more environmentally friendly and less congested?
 What measures can we take to ensure our service is accessible and beneficial to the entire urban community?
 How do we uphold ethical practices and public trust as we grow and navigate competitive urban markets?
-
 
 C. Strategy with Ethical Impacts and Safeguards
 
@@ -52,4 +49,21 @@ Key Result 3: receiver a user satisfaction score of at least 90% by the end of 2
 Metric: Conduct  regular consumer satisfaction surveys and calculate the average score.
 Experiment: Implement a feature in the app for users to rate their satisfaction with the service. It will prompt the user to rate it at a 1-10 scale rate with 1 being the worst and 10 being the best. Then calculate the average user satisfaction score.
 
-Ethical Issues/Impact: Implementing a pricing model that is affordable for at least 90% of our users, could inadvertently exclude the remaining 10% from being able to afford 
+Ethical Issues/Impact: Implementing a pricing model that is affordable for at least 90% of our users, could inadvertently exclude the remaining 10% from being able to afford our services. Partnerships with local governments and organizations could lead to conflicts of interests.
+Ethical Safeguard: Regularly review and adjust the pricing model to maximize affordability. Maintaining transparency in partnerships and prioritize the needs of the community.
+
+Objective 3: Uphold Ethical Practice and Maintain Public Trust:
+Key Result 1: Obtain needed  certifications and comply with all the relevant regulations by Q1 of 2024.
+Metric: Track the progress of obtaining certifications and compliance status with regulations.
+Experiment: Regularly conduct internal audits to ensure compliance will all the relevant regulations and laws.
+
+Key Result 2: Implement a transparent data privacy policy that earns a user trust score of 95% or higher in customer surveys by  the end of 2026. 
+Metric: Conduct regular surveys to measure user’s trust and understanding of the data privacy policy.
+Experiment: Run user education campaigns about the data privacy policy and measure the change in user trust score
+.
+Key Result 3: Maintain a zero-tolerance policy towards unethical practices, aiming for zero incidents through 2027.
+Metric: Monitor and report any incidents of unethical practices. Our goal is to have zero incidents.
+Experiment: Implementing a reporting system that allows users and employees to report any unethical practices that were witnessed. Report it and take immediate action when deemed necessary.
+
+Ethical Issues/Impact: Compiling with all regulations can be difficult due to the variance of laws in different regions. A transparent data privacy policy could still be misinterpreted or misread by users.
+Ethical Safeguard: Regularly review and update compliance measures that reflect changes in laws and regulations. Provide clear and easy to understand explanations of the policy to users.
