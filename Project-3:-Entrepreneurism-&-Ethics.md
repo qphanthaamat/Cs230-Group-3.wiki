@@ -18,9 +18,9 @@ How do we uphold ethical practices and public trust as we grow and navigate comp
 
 **C. Strategy with Ethical Impacts and Safeguards**
 
+**1st OKR**
 
-
-**OKR 1:** CityLink Solutions is committed to leveraging technology to enhance urban mobility. Our primary objective is to develop a mobile-based application that will revolutionize the way people travel within cities. We believe that by integrating technology into our services, we can provide a more efficient, convenient, and user-friendly transportation solution. This will not only improve the commuting experience for individuals but also contribute to reducing traffic congestion and pollution in urban areas.
+**Objective 1:** CityLink Solutions is committed to leveraging technology to enhance urban mobility. Our primary objective is to develop a mobile-based application that will revolutionize the way people travel within cities. We believe that by integrating technology into our services, we can provide a more efficient, convenient, and user-friendly transportation solution. This will not only improve the commuting experience for individuals but also contribute to reducing traffic congestion and pollution in urban areas.
 
 **Key Result 1:**  To achieve our objective, our key result is the development and launch of a mobile-based app for on-demand air travel by the fourth quarter of 2024. This app will serve as the primary platform for our users to access our services. It will be designed with a user-friendly interface and will include features such as real-time tracking, easy booking, and payment options. The successful launch of this app will be a significant milestone for CityLink Solutions, marking our entry into the market.
 
@@ -45,9 +45,9 @@ How do we uphold ethical practices and public trust as we grow and navigate comp
 **Ethical Safeguard:**  As an ethical safeguard and as the app gets developed, we will ensure that data encryption and privacy measures are in place. We will also regularly update the app so it can support a wider range of devices and minimize e-waste. This will help us uphold our commitment to ethical practices and public trust as we grow and navigate competitive urban markets.
 
 
+**2nd OKR**
 
-
-**OKR 2:** CityLink Solutions is dedicated to promoting accessibility and community benefits. Our goal is to ensure that our services are not only accessible to a broad range of users but also contribute positively to the communities we serve. We believe that by focusing on accessibility and community benefits, we can make a significant impact on urban mobility and quality of life.
+**Objective 2:** CityLink Solutions is dedicated to promoting accessibility and community benefits. Our goal is to ensure that our services are not only accessible to a broad range of users but also contribute positively to the communities we serve. We believe that by focusing on accessibility and community benefits, we can make a significant impact on urban mobility and quality of life.
 
 **Key Result 1:** Our first key result under this objective is to implement a pricing model that is affordable for at least 90% of the urban population by the end of 2026. We understand that affordability is a key factor in accessibility, and we are committed to ensuring that our services are within reach for the majority of city dwellers.
 
@@ -71,9 +71,9 @@ How do we uphold ethical practices and public trust as we grow and navigate comp
 **Ethical Safeguard:** As an ethical safeguard, we will regularly review and adjust the pricing model to maximize affordability. We will also maintain transparency in our partnerships and prioritize the needs of the community. This will help us uphold our commitment to ethical practices and public trust as we grow and navigate competitive urban markets.
 
 
+**3rd OKR**
 
-
-**OKR 3:** The objective of upholding ethical practice and maintaining public trust is a cornerstone of our organization’s mission. This involves ensuring that we operate in a manner that is not only legal but also ethical and transparent. We believe that by doing so, we can foster a strong relationship with our stakeholders, which is crucial for our long-term success.
+**Objective 3:** The objective of upholding ethical practice and maintaining public trust is a cornerstone of our organization’s mission. This involves ensuring that we operate in a manner that is not only legal but also ethical and transparent. We believe that by doing so, we can foster a strong relationship with our stakeholders, which is crucial for our long-term success.
 
 **Key Result 1**: To achieve this objective, one of our key results is to obtain the necessary certifications and ensure compliance with all relevant regulations by the first quarter of 2024. This involves a thorough review of our current operations and the implementation of any necessary changes to meet these standards. We understand that this is a complex process that requires a significant investment of time and resources. However, we believe that it is a worthwhile endeavor that will not only ensure our legal compliance but also demonstrate our commitment to ethical business practices.
 
