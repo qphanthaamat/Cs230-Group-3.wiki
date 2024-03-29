@@ -18,6 +18,8 @@ How do we uphold ethical practices and public trust as we grow and navigate comp
 
 **C. Strategy with Ethical Impacts and Safeguards**
 
+
+
 **OKR 1:** CityLink Solutions is committed to leveraging technology to enhance urban mobility. Our primary objective is to develop a mobile-based application that will revolutionize the way people travel within cities. We believe that by integrating technology into our services, we can provide a more efficient, convenient, and user-friendly transportation solution. This will not only improve the commuting experience for individuals but also contribute to reducing traffic congestion and pollution in urban areas.
 
 **Key Result 1:**  To achieve our objective, our key result is the development and launch of a mobile-based app for on-demand air travel by the fourth quarter of 2024. This app will serve as the primary platform for our users to access our services. It will be designed with a user-friendly interface and will include features such as real-time tracking, easy booking, and payment options. The successful launch of this app will be a significant milestone for CityLink Solutions, marking our entry into the market.
@@ -44,6 +46,7 @@ How do we uphold ethical practices and public trust as we grow and navigate comp
 
 
 
+
 **OKR 2:** CityLink Solutions is dedicated to promoting accessibility and community benefits. Our goal is to ensure that our services are not only accessible to a broad range of users but also contribute positively to the communities we serve. We believe that by focusing on accessibility and community benefits, we can make a significant impact on urban mobility and quality of life.
 
 **Key Result 1:** Our first key result under this objective is to implement a pricing model that is affordable for at least 90% of the urban population by the end of 2026. We understand that affordability is a key factor in accessibility, and we are committed to ensuring that our services are within reach for the majority of city dwellers.
@@ -66,6 +69,9 @@ How do we uphold ethical practices and public trust as we grow and navigate comp
 
 **Ethical Issues/Impact:** We recognize that implementing a pricing model that is affordable for at least 90% of our users could inadvertently exclude the remaining 10% from being able to afford our services. We are committed to addressing this issue and exploring ways to make our services accessible to all.
 **Ethical Safeguard:** As an ethical safeguard, we will regularly review and adjust the pricing model to maximize affordability. We will also maintain transparency in our partnerships and prioritize the needs of the community. This will help us uphold our commitment to ethical practices and public trust as we grow and navigate competitive urban markets.
+
+
+
 
 **OKR 3:** The objective of upholding ethical practice and maintaining public trust is a cornerstone of our organization’s mission. This involves ensuring that we operate in a manner that is not only legal but also ethical and transparent. We believe that by doing so, we can foster a strong relationship with our stakeholders, which is crucial for our long-term success.
 
