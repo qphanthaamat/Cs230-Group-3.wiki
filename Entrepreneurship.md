@@ -5,16 +5,16 @@ CityLink Solutions is an innovative tech startup poised to redefine urban mobili
 
 ### B. Long-Term Vision Statement
 
-### Goals:
+1. Goals:
 CityLink Solutions is driven by the ambition to transform urban travel dynamics. We aim to reduce the congestion and pollution associated with traditional transportation methods by providing a reliable, user-friendly, and sustainable alternative. We strive to build a world in which every travel is not only efficient but also environmental friendly. Our mission is to pioneer cutting-edge technology and services that promote sustainability without sacrificing performance or comfort. Through relentless innovation and dedication to eco-conscious practices, we aim to redefine transportation norms. From electric vehicles to smart transportation systems, we envision a comprehensive ecosystem that optimizes resources and minimizes carbon impact. 
 
-### Idea Origination:
+2. Idea Origination:
 The spark for CityLink Solutions came from a shared observation among the founders: the pressing need for a more adaptive, less polluting urban transport system. This led to the vision of harnessing technology to create smarter, greener, and more accessible transportation solutions for urban environments.
 
-### Purpose/Values/Mission:
+3. Purpose/Values/Mission:
 Our core purpose is to foster better connectivity within urban areas in harmony with the environment and community needs. We prioritize innovation, sustainability, and accessibility. Our mission is to offer a transportation solution that is not just a means to an end but a step towards healthier, more vibrant cities.
 
-### Key Questions:
+4. Key Questions:
 How can we employ technology to make urban transportation more environmentally friendly and less congested?
 What measures can we take to ensure our service is accessible and beneficial to the entire urban community?
 How do we uphold ethical practices and public trust as we grow and navigate competitive urban markets?
