@@ -80,9 +80,9 @@ At CityLink Solutions, we  have a strong enthusiasm about the possibility of com
 However, among the enthusiasm, there is a fear of failure, especially in a highly competitive field. We are concerned about the difficulty of negotiating regulatory impediments, managing rapid technology changes, and ensuring financial viability. While we are ready to face these challenges, we use these problems to constantly develop and adapt, pushing the limits of what is possible in transportation technology. 
 
  C. Summary:
-Innovation
-Customer-Centric Approach
-Agile & Adaptive
-Social Responsibility
-Continuous Learning & Development
+* Innovation
+* Customer-Centric Approach
+* Agile & Adaptive
+* Social Responsibility
+* Continuous Learning & Development
 
