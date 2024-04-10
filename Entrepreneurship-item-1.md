@@ -19,7 +19,7 @@ How do we uphold ethical practices and public trust as we grow and navigate comp
 
 ### C. Strategy with Ethical Impacts and Safeguards
 
-Objective 1: Enhancing Urban Mobility with Technology
+**Objective 1**: Enhancing Urban Mobility with Technology
 Key Result 1: Develop and Launch a Mobile-Based app for on-demand air travel by Q4 of 2024.
 Metric: Track the development progress of the app and the launch date.
 Experiment: Conduct a beta test for the app with a small group of users before launch. Then collect the feedback from the users and make any necessary adjustments.
