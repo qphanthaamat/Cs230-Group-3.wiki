@@ -1,1 +1,1 @@
-Welcome to the Cs230-Group-3 wiki!
+Cs230-Group-3
