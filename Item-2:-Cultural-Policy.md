@@ -10,3 +10,5 @@ At CityLink Solutions, we have a strong enthusiasm about the possibility of comp
 * Agile & Adaptive
 * Social Responsibility
 * Continuous Learning & Development
+
+[[Item 3: Ethical policy]]
